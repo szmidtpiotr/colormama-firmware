@@ -1,0 +1,6 @@
+product=szyld-proba
+version=1.0.1
+size=1199088
+sha256=9593380f8f56d9805483a378e8fe8dfb858115d5b073573e7a2f0e2a7d560e57
+notes=Kierunek liter do ustawienia w panelu, pierwsze M i A odwrócone
+sig=MEUCIG0rb1og+JNnRURTARB0i5c3ZUsLkw7/QtDIHJhW0JZ/AiEAjOW2+pmagHX66DHYV1EId8oTLaSFSHV4DEAVLBj8q3g=

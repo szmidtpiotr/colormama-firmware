@@ -1,0 +1,6 @@
+product=szyld
+version=1.0.1
+size=1200432
+sha256=4d0d01cff51be6c0d3f79691698a717764dea302ec2eb6568bc7309024ed15f7
+notes=Kierunek liter do ustawienia w panelu, pierwsze M i A odwrócone
+sig=MEYCIQCIOI7YqP2Ql9C99bOrvQLwEy3fjjVI8GsEBcwikdPcAwIhAIWZ7E8Sl5zA6y0e7fhDrOEEFCNNeNIyVGEaymj2lFvB

@@ -1,0 +1,20 @@
+name: Strona wydania
+# Tag wysyła prywatne repo z kodem. Szyld czyta pliki z gałęzi main, strona jest dla ludzi.
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+          V="${GITHUB_REF_NAME#v}"
+          cp "szyld/$V/firmware.bin" "colormama-szyld-$V.bin"
+          git tag -l --format='%(contents:subject)' "$GITHUB_REF_NAME" > notes.txt
+          gh release create "$GITHUB_REF_NAME" --title "Szyld Colormama $V" --notes-file notes.txt "colormama-szyld-$V.bin"
