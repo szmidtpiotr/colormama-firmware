@@ -1,6 +1,6 @@
 product=szyld
-version=1.0.2
-size=1182192
-sha256=442e3b202d19aac67c040960d2705049fe91877eabb564b96d9230b06a0c3867
-notes=Reakcja na dźwięk widoczna we wszystkich trybach, bez Home Assistant
-sig=MEQCIGETX6HAyMWHGUhIH29UkS2m4N+DfHb3bU9+eSMM7RgyAiBVxkBmbqd3q4uwd3wFR8yQ7xJndNgLKM0oTAvoEycIgQ==
+version=1.0.3
+size=1184560
+sha256=50ca2e4f3a2e014204c1dd6a38d67a23d66b6683184d69bb0ecc622c3c8d8b16
+notes=Własny kolor każdej litery i mocniejsza reakcja na dźwięk
+sig=MEUCIQDSbqBtkKKbTya4BxeqgM3JDnDXZbyiwn31hjFA4l3NPQIgUnZUkUboCBPMhuvRpkiEIxQQDXkTJs4AEl7FCVTRL5g=

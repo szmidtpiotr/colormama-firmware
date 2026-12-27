@@ -1,6 +1,6 @@
 product=szyld-proba
-version=1.0.2
-size=1180816
-sha256=85a99027bc065615e7e05ae39b924cbe051b63ca7b6731e42c7aea066b6774c7
-notes=Reakcja na dźwięk widoczna we wszystkich trybach, bez Home Assistant
-sig=MEUCIDfkD8gU3ZJRjkInJ2Fx7E1Iaal6301xkBVTcKmFddLLAiEAiUZWhs8Z540iKvslmnmHZVVCvx4f0HA2MWjT61f9/HU=
+version=1.0.3
+size=1183200
+sha256=f5f438729a7be507ac08320c9f47c2eb545010bd7f0cb92d09c3d82215e56cdd
+notes=Własny kolor każdej litery i mocniejsza reakcja na dźwięk
+sig=MEQCID4DQUKbMMo21wT+op/YxANdNiu/Q/eHgJwK4Eg9wbc/AiBSytul8S5gOvlp+rplLW6ZGK3osETtri1Z/p0eZTEI8A==
