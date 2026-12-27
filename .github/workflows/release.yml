@@ -1,8 +1,10 @@
 name: Strona wydania
-# Tag wysyła prywatne repo z kodem. Szyld czyta pliki z gałęzi main, strona jest dla ludzi.
+# Pliki wysyła prywatne repo z kodem. Szyld czyta je z gałęzi main, strona jest dla ludzi.
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: [szyld/latest.txt]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -13,8 +15,8 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
-          V="${GITHUB_REF_NAME#v}"
+          V=$(sed -n 's/^version=//p' szyld/latest.txt)
+          sed -n 's/^notes=//p' szyld/latest.txt > notes.txt
           cp "szyld/$V/firmware.bin" "colormama-szyld-$V.bin"
-          git tag -l --format='%(contents:subject)' "$GITHUB_REF_NAME" > notes.txt
-          gh release create "$GITHUB_REF_NAME" --title "Szyld Colormama $V" --notes-file notes.txt "colormama-szyld-$V.bin"
+          gh release view "v$V" >/dev/null 2>&1 ||
+            gh release create "v$V" --verify-tag --title "Szyld Colormama $V" --notes-file notes.txt "colormama-szyld-$V.bin"

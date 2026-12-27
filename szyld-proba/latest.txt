@@ -1,6 +1,6 @@
 product=szyld-proba
-version=1.0.1
-size=1199088
-sha256=9593380f8f56d9805483a378e8fe8dfb858115d5b073573e7a2f0e2a7d560e57
-notes=Kierunek liter do ustawienia w panelu, pierwsze M i A odwrócone
-sig=MEUCIG0rb1og+JNnRURTARB0i5c3ZUsLkw7/QtDIHJhW0JZ/AiEAjOW2+pmagHX66DHYV1EId8oTLaSFSHV4DEAVLBj8q3g=
+version=1.0.2
+size=1180816
+sha256=85a99027bc065615e7e05ae39b924cbe051b63ca7b6731e42c7aea066b6774c7
+notes=Reakcja na dźwięk widoczna we wszystkich trybach, bez Home Assistant
+sig=MEUCIDfkD8gU3ZJRjkInJ2Fx7E1Iaal6301xkBVTcKmFddLLAiEAiUZWhs8Z540iKvslmnmHZVVCvx4f0HA2MWjT61f9/HU=

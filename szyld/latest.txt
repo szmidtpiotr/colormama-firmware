@@ -1,6 +1,6 @@
 product=szyld
-version=1.0.1
-size=1200432
-sha256=4d0d01cff51be6c0d3f79691698a717764dea302ec2eb6568bc7309024ed15f7
-notes=Kierunek liter do ustawienia w panelu, pierwsze M i A odwrócone
-sig=MEYCIQCIOI7YqP2Ql9C99bOrvQLwEy3fjjVI8GsEBcwikdPcAwIhAIWZ7E8Sl5zA6y0e7fhDrOEEFCNNeNIyVGEaymj2lFvB
+version=1.0.2
+size=1182192
+sha256=442e3b202d19aac67c040960d2705049fe91877eabb564b96d9230b06a0c3867
+notes=Reakcja na dźwięk widoczna we wszystkich trybach, bez Home Assistant
+sig=MEQCIGETX6HAyMWHGUhIH29UkS2m4N+DfHb3bU9+eSMM7RgyAiBVxkBmbqd3q4uwd3wFR8yQ7xJndNgLKM0oTAvoEycIgQ==
